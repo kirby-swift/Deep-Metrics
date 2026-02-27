@@ -1,21 +1,10 @@
-//
-//  ContentView.swift
-//  Deep Metrics
-//
-//  Created by Павлов Николай on 27.02.2026.
-//
+// made by kirby_swift
 
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        DashboardView()
     }
 }
 

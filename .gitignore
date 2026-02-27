@@ -1,0 +1,10 @@
+build/
+*.xcarchive
+*.ipa
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+*.moved-aside
+*.hmap
+*.ipa

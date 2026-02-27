@@ -1,9 +1,4 @@
-//
-//  Deep_MetricsApp.swift
-//  Deep Metrics
-//
-//  Created by Павлов Николай on 27.02.2026.
-//
+// made by kirby_swift
 
 import SwiftUI
 
